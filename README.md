@@ -14,7 +14,7 @@ Windows uçun bepul ofis tōplami: **Hujjat** (matn), **Jadval** (elektron jadva
 - PDF ga saqlaş va çop etiş
 - Tayyor şablonlar: ariza, xat, rezyume, şartnoma, hisob-faktura, byudjet, taqdimotlar
 - 5 til: oʻzbekça (yangi alifbo, eski lotin, kirill), русский, English
-- Internetsiz işlaydi, reklama yoʻq
+- Bepul va internetsiz işlaydi
 - Yangi versiyalar avtomatik keladi
 
 ## Talablar
@@ -23,4 +23,4 @@ Windows 10 yoki 11, 64-bit.
 
 ---
 
-**English.** Power Ofis is a free office suite for Windows: documents, spreadsheets and presentations. It opens and saves `.docx`, `.xlsx`, `.pptx` and `.csv`, works offline, has no ads and updates itself. Download the latest installer from [Releases](https://github.com/shukurxanov/power-ofis/releases/latest).
+**English.** Power Ofis is a free office suite for Windows: documents, spreadsheets and presentations. It opens and saves `.docx`, `.xlsx`, `.pptx` and `.csv`, works offline and updates itself. Download the latest installer from [Releases](https://github.com/shukurxanov/power-ofis/releases/latest).
